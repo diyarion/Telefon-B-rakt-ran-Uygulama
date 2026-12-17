@@ -75,3 +75,6 @@ videolar = [
 ## Lisans
 
 MIT
+TERMINALDEN INDIRILMESI GEREKENLER 
+pip install opencv-python ultralytics python-vlc
+SONRA KURULUMpython odaklan.py
