@@ -52,6 +52,11 @@ Videolar ve `yolov8n.pt` kodla **aynı klasörde** olmalı.
 ```bash
 python main.py
 ```
+## Hata alırsan
+TERMINALDEN INDIRILMESI GEREKENLER <br>
+pip install opencv-python ultralytics python-vlc <br>
+SONRA KURULUM <br>
+python odaklan.py <br>
 
 Programı kapatmak için terminalde `Ctrl + C` bas.
 
@@ -75,6 +80,3 @@ videolar = [
 ## Lisans
 
 MIT
-TERMINALDEN INDIRILMESI GEREKENLER 
-pip install opencv-python ultralytics python-vlc
-SONRA KURULUMpython odaklan.py
